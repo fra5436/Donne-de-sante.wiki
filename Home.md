@@ -1,4 +1,4 @@
-# Welcome to the Donn-e-de-sant-e wiki!
+# Welcome to the Donne de sante wiki!
 
 ## Des trucs autours de données de santés
 
