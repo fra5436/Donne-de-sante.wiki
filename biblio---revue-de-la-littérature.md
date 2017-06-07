@@ -1,6 +1,9 @@
 # Ressource biblio + revue de la littérature
 ## autisme CIRE juin 2017
 
+[le doc de base , la base de la base de base](La recherche bibliographique en santé Méthode, pratiques et outils)
+******
+
 
 [BDSP : Banque de donnée en santée publique ] (http://www.bdsp.ehesp.fr/Base/)
 
@@ -55,4 +58,16 @@ Liste de titres de périodiques (Journals, Journals directory)
 en libre accés
 -[Highwire (revues scientifiques internationales)](http://home.highwire.org/)
 -<http://www.freemedicaljournals.com/>
+
+#### Producteurs de données français
+
+•La documentation française, [Rapports publics](http://www.ladocumentationfrancaise.fr/rapports-publics)
+•[Le portail des agences sanitaires françaises](http://solidarites-sante.gouv.fr/les-agences-sanitaires,1695.html)
+•Inserm, [Portail épidémiologie](https://epidemiologie-france.aviesan.fr/) - France
+•[Législation française](https://www.legifrance.gouv.fr/)
+[Les données institutionnelles françaises](http://www.data.gouv.fr/fr/)
+
+
+
+
 
